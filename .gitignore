@@ -1,0 +1,9 @@
+.vs/
+x64/
+Debug/
+Release/
+*.pch
+*.db
+*.ipch
+*.obj
+*.exe
